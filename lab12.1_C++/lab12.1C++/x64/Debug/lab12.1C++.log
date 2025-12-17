@@ -1,0 +1,5 @@
+﻿  functions.cpp
+  main.cpp
+D:\lab12.1_C++\lab12.1C++\main.cpp(10,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  Generating Code...
+  lab12.1C++.vcxproj -> D:\lab12.1_C++\x64\Debug\lab12.1C++.exe
